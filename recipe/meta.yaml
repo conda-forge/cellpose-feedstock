@@ -1,13 +1,13 @@
 {% set name = "cellpose" %}
-{% set version = "4.1.1" %}
+{% set version = "4.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/cellpose-{{ version }}.tar.gz
-  sha256: 859c732c8edede78ec7ee6537c5cfb18ab54f3dc01846adc10edca0cec124094
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cellpose-{{ version }}.tar.gz
+  sha256: 90cb516de32657906e5be9642369d51c37f21059989b14acfe7916e28e793153
 
 build:
   entry_points:
